@@ -2,11 +2,11 @@ Welcome to the 42_Born2BeRoot wiki!
 
 # Link collection
 
-## General
-### Vi editor:
+## Editors
+### Vi
 http://www.inf.fu-berlin.de/lehre/WS98/brueckenkurs/skript/node9.html
 https://www.thomas-krenn.com/de/wiki/Vi_Editor_Tipps_und_Tricks
-### Nano editor
+### Nano
 https://www.debinux.de/2014/11/copy-paste-mit-nano/
 
 ## Virtual Machine: General
@@ -333,7 +333,7 @@ https://de.wikipedia.org/wiki/Netzmaske
 IP Adresses:  
 https://de.wikipedia.org/wiki/IP-Adresse
 
-## USer (Group) Management II
+## User (Group) Management II
 List all users with `cat /etc/passwd`  
 Aus <https://linuxize.com/post/how-to-list-users-in-linux/> 
 
